@@ -1,0 +1,20 @@
+{
+  "fileExtensions": ["ts", "tsx", "js", "jsx", "mjs", "cjs", "html", "py", "yml", "yaml"],
+  "skipPaths": ["*/node_modules/*", "*/dist/*", "*/build/*", "*.test.*", "*.spec.*"],
+  "dtoFileGlob": "*.dto.ts",
+  "severity": {},
+  "bindings": {
+    "logoutCall": { "pattern": "", "hint": "" },
+    "passwordHash": { "pattern": "" },
+    "passwordStrengthCheck": { "pattern": "", "hint": "" },
+    "sessionRevoke": { "pattern": "", "hint": "" },
+    "safeUploadInterceptor": { "pattern": "", "hint": "" },
+    "adminAccessVerifier": { "pattern": "", "hint": "" },
+    "roleKeyAllowList": { "pattern": "", "hint": "" },
+    "logRedaction": { "pattern": "", "hint": "" },
+    "sensitiveStorageCleanup": { "pattern": "", "hint": "" },
+    "socketAuthGuard": { "pattern": "", "hint": "" },
+    "documentRenderer": { "pattern": "", "hint": "" },
+    "safeExportCell": { "pattern": "", "hint": "" }
+  }
+}
